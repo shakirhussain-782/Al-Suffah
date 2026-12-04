@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Al-Suffah Public High School Sohbat Pur</title>
+<link rel="stylesheet" href="styles.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+<nav class="navbar">
+  <div class="container nav-inner">
+    <a href="#home" class="brand">
+      <svg class="logo" viewBox="0 0 64 64" width="46" height="46" aria-label="Al-Falah logo">
+        <defs>
+          <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stop-color="#1e3a8a"/>
+            <stop offset="100%" stop-color="#0ea5e9"/>
+          </linearGradient>
+        </defs>
+        <circle cx="32" cy="32" r="30" fill="url(#g)"/>
+        <path d="M32 12 L36 26 L50 26 L39 34 L43 48 L32 40 L21 48 L25 34 L14 26 L28 26 Z" fill="#fbbf24"/>
+        <text x="32" y="58" text-anchor="middle" font-size="8" fill="#fff" font-family="Poppins" font-weight="700">AL-FALAH</text>
+      </svg>
+      <div class="brand-text">
+        <span class="brand-name">Al-Suffah</span>
+        <span class="brand-sub">Public High School, Sohbat Pur</span>
+      </div>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="Menu" onclick="document.getElementById('navLinks').classList.toggle('open')">☰</button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#programs">Programs</a></li>
+      <li><a href="#admission">Admission</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li><a href="#location">Location</a></li>
+    </ul>
+  </div>
+</nav>
+
+<section id="home" class="hero">
+  <div class="hero-overlay"></div>
+  <div class="container hero-content">
+    <div class="marquee"><span>🎓 Admissions Open 2026-27 — Apply Now! &nbsp;&nbsp;&nbsp; 🎓 Admissions Open 2026-27 — Apply Now! &nbsp;&nbsp;&nbsp;</span></div>
+    <p class="eyebrow">Welcome to</p>
+    <h1>Al-Suffah Public High School</h1>
+    <p class="hero-sub">Sohbat Pur — Nurturing minds, building futures. Excellence in education since 1998.</p>
+    <div class="hero-actions">
+      <a href="#admission" class="btn btn-primary">Apply for Admission</a>
+      <a href="#about" class="btn btn-ghost">Learn More</a>
+    </div>
+    <div class="hero-stats">
+      <div><strong>1200+</strong><span>Students</span></div>
+      <div><strong>60+</strong><span>Teachers</span></div>
+      <div><strong>95%</strong><span>Pass Rate</span></div>
+      <div><strong>25+</strong><span>Years</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="about" class="section">
+  <div class="container">
+    <div class="section-head">
+      <span class="kicker">About Us</span>
+      <h2>Empowering Every Student to Excel</h2>
+      <p>Al-Suffah Public High School Sohbat Pur is committed to delivering quality education with modern facilities, dedicated faculty, and a values-driven environment.</p>
+    </div>
+    <div class="cards three">
+      <div class="card">
+        <div class="card-icon">🎯</div>
+        <h3>Our Mission</h3>
+        <p>To provide holistic education that develops academic excellence, character, and leadership in every student.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon">👁️</div>
+        <h3>Our Vision</h3>
+        <p>To be the leading educational institution in Sohbat Pur, producing confident and responsible citizens.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon">💎</div>
+        <h3>Our Values</h3>
+        <p>Integrity, discipline, respect, and a lifelong passion for learning guide everything we do.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="programs" class="section alt">
+  <div class="container">
+    <div class="section-head">
+      <span class="kicker">Programs</span>
+      <h2>Academic Programs</h2>
+    </div>
+    <div class="cards four">
+      <div class="card program">
+        <h3>Primary (1-5)</h3>
+        <p>Foundation years with activity-based learning.</p>
+      </div>
+      <div class="card program">
+        <h3>Middle (6-8)</h3>
+        <p>Building strong fundamentals across subjects.</p>
+      </div>
+      <div class="card program">
+        <h3>Matric Science</h3>
+        <p>Physics, Chemistry, Biology & Maths.</p>
+      </div>
+      <div class="card program">
+        <h3>Matric Arts</h3>
+        <p>Humanities, commerce & social sciences.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="admission" class="section">
+  <div class="container">
+    <div class="section-head">
+      <span class="kicker">Admissions 2026-27</span>
+      <h2>Online Admission Form</h2>
+      <p>Fill in the details below. Our team will contact you within 2 working days.</p>
+    </div>
+    <form id="admissionForm" class="form" novalidate>
+      <div class="form-grid">
+        <div class="field">
+          <label>Student Full Name *</label>
+          <input type="text" name="studentName" required placeholder="e.g. Ali Khan">
+        </div>
+        <div class="field">
+          <label>Father's Name *</label>
+          <input type="text" name="fatherName" required>
+        </div>
+        <div class="field">
+          <label>Date of Birth *</label>
+          <input type="date" name="dob" required>
+        </div>
+        <div class="field">
+          <label>Gender *</label>
+          <select name="gender" required>
+            <option value="">Select</option>
+            <option>Male</option>
+            <option>Female</option>
+          </select>
+        </div>
+        <div class="field">
+          <label>Class Applying For *</label>
+          <select name="class" required>
+            <option value="">Select</option>
+            <option>Class 1</option><option>Class 2</option><option>Class 3</option>
+            <option>Class 4</option><option>Class 5</option><option>Class 6</option>
+            <option>Class 7</option><option>Class 8</option><option>Class 9 (Science)</option>
+            <option>Class 9 (Arts)</option><option>Class 10 (Science)</option><option>Class 10 (Arts)</option>
+          </select>
+        </div>
+        <div class="field">
+          <label>Previous School</label>
+          <input type="text" name="prevSchool">
+        </div>
+        <div class="field">
+          <label>Contact Number *</label>
+          <input type="tel" name="phone" required placeholder="+92 3XX XXXXXXX">
+        </div>
+        <div class="field">
+          <label>Email</label>
+          <input type="email" name="email">
+        </div>
+        <div class="field full">
+          <label>Home Address *</label>
+          <textarea name="address" required rows="3"></textarea>
+        </div>
+      </div>
+      <button type="submit" class="btn btn-primary">Submit Application</button>
+      <p id="formMsg" class="form-msg"></p>
+    </form>
+  </div>
+</section>
+
+<section id="location" class="section alt">
+  <div class="container">
+    <div class="section-head">
+      <span class="kicker">Find Us</span>
+      <h2>Our Location</h2>
+      <p>Al-Suffah Public High School, Sohbat Pur, Balochistan, Pakistan</p>
+    </div>
+    <div class="map-wrap">
+      <iframe
+        title="School Location"
+        src="https://www.google.com/maps?q=Sohbat+Pur+Balochistan+Pakistan&output=embed"
+        loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="section">
+  <div class="container contact-grid">
+    <div>
+      <h2>Get in Touch</h2>
+      <p>We'd love to hear from you. Reach out for admissions, queries, or visits.</p>
+      <ul class="contact-list">
+        <li>📍 Sohbat Pur, Balochistan, Pakistan</li>
+        <li>📞 +92 345 7110814</li>
+        <li><a href="https://wa.me/923457110814" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:6px;"><svg viewBox="0 0 24 24" width="18" height="18" fill="#25d366"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+ WhatsApp: +92 345 7110814</a></li>
+        <li>✉️ info@alsuffah.edu.pk</li>
+        <li>⏰ Mon–Sat: 8:00 AM – 2:00 PM</li>
+      </ul>
+    </div>
+    <div class="contact-card">
+      <h3>Quick Enquiry</h3>
+      <form id="enquiryForm">
+        <input type="text" placeholder="Your Name" required>
+        <input type="tel" placeholder="Phone" required>
+        <textarea placeholder="Message" rows="3" required></textarea>
+        <button type="submit" class="btn btn-primary">Send</button>
+        <p id="enqMsg" class="form-msg"></p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container footer-inner">
+    <div>
+      <strong>Al-Suffah Public High School</strong>
+      <p>Sohbat Pur, Balochistan</p>
+    </div>
+    <p>© 2026 Al-Suffah Public High School. All rights reserved.</p>
+  </div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/923457110814" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+  <svg viewBox="0 0 24 24" width="30" height="30" fill="#fff"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+</a>
+
+<div id="admissionPopup" class="popup">
+  <div class="popup-card">
+    <button class="popup-close" id="popupClose" aria-label="Close">×</button>
+    <h3>🎓 Admissions Open 2027</h3>
+    <p>Al-Suffah Public High School Sohbat Pur is now accepting applications for the 2027 session. Apply today!</p>
+    <a href="#admission" class="btn btn-primary" id="popupApply">Apply Now</a>
+  </div>
+</div>
+</body>
+</html>
